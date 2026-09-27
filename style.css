@@ -1,8 +1,722 @@
-.navIcon {
-    color : red
+/* ==============================
+   RESET
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-/* This code belongs to External CSS */
-#himanshuText {
-    /* font-size: 10px; */
-    color : green;
+
+html {
+    scroll-behavior: smooth;
 }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff8fb;
+    color: #263449;
+}
+
+
+/* ==============================
+   HEADER
+================================= */
+
+header {
+    height: 110px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 8%;
+
+    background-color: #fff8fb;
+
+    border-bottom: 1px solid #f4d9e3;
+
+    position: relative;
+
+    z-index: 10;
+}
+
+
+/* ==============================
+   LOGO
+================================= */
+
+.logo {
+    font-size: 36px;
+
+    font-weight: bold;
+
+    color: #d92f69;
+
+    white-space: nowrap;
+}
+
+
+/* ==============================
+   NAVIGATION
+================================= */
+
+nav {
+    margin-left: auto;
+
+    margin-right: 0;
+}
+
+nav h1 {
+    margin: 0;
+
+    font-size: 18px;
+
+    font-weight: normal;
+}
+
+.navicon {
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    margin-left: 8px;
+
+    text-decoration: none;
+
+    color: #d92f69;
+
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+
+/* Home button */
+
+.navicon:first-child {
+    background-color: #e83e78;
+
+    color: white;
+}
+
+
+/* Hover */
+
+.navicon:hover {
+    background-color: #f8c9d9;
+
+    color: #c72b5d;
+
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   HEADER IMAGE
+================================= */
+
+/*
+   Your image is inside HEADER
+   in your current HTML.
+
+   We position it independently
+   so it doesn't disturb the navbar.
+*/
+
+header > img {
+    position: absolute;
+
+    left: 8%;
+
+    top: 180px;
+
+    width: 380px !important;
+
+    height: 380px !important;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 8px solid #ffd6e3;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+
+    z-index: 2;
+}
+
+
+/* ==============================
+   HERO SECTION
+================================= */
+
+.hero {
+    min-height: 750px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 80px 8% 80px 44%;
+
+    background-color: #fff8fb;
+
+    position: relative;
+}
+
+
+/* ==============================
+   INTRO CONTENT
+================================= */
+
+.content {
+    width: 100%;
+
+    max-width: 750px;
+}
+
+
+/* Hii, I am */
+
+.content h3 {
+    font-size: 32px;
+
+    font-weight: 600;
+
+    color: #263449;
+
+    margin-bottom: 8px;
+}
+
+
+/* Name */
+
+.content h1 {
+    font-size: 58px;
+
+    line-height: 1.1;
+
+    color: #d92f69;
+
+    margin-bottom: 20px;
+
+    white-space: nowrap;
+}
+
+
+/* Job title */
+
+.content p:first-of-type {
+    font-size: 21px;
+
+    font-weight: 500;
+
+    color: #34465e;
+
+    margin-bottom: 25px;
+}
+
+
+/* Description */
+
+.content p {
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    color: #526176;
+
+    margin-bottom: 18px;
+}
+
+
+/* ==============================
+   VIEW MY WORK BUTTON
+================================= */
+
+.btn {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 14px 30px;
+
+    background-color: #e83e78;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #c92d61;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(232, 62, 120, 0.25);
+}
+
+
+/* ==============================
+   SOCIAL LINKS
+================================= */
+
+.social-icons {
+    display: flex;
+
+    gap: 30px;
+
+    margin-top: 30px;
+}
+
+.social-icons a {
+    color: #d92f69;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #a91f4e;
+
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   FOOTER
+================================= */
+
+footer {
+    width: 100%;
+
+    background-color: #e83e78;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin: 0;
+}
+
+footer p {
+    margin: 0;
+
+    font-size: 15px;
+}
+
+
+/* ==============================
+   TABLET
+================================= */
+
+@media (max-width: 1100px) {
+
+    header {
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .navicon {
+        padding: 10px 14px;
+
+        margin-left: 3px;
+    }
+
+    header > img {
+        left: 5%;
+
+        width: 320px !important;
+
+        height: 320px !important;
+
+        top: 200px;
+    }
+
+    .hero {
+        padding-left: 43%;
+        padding-right: 5%;
+    }
+
+    .content h1 {
+        font-size: 45px;
+    }
+
+    .content h3 {
+        font-size: 26px;
+    }
+
+    .content p {
+        font-size: 16px;
+    }
+}
+
+
+/* ==============================
+   MOBILE
+================================= */
+
+@media (max-width: 800px) {
+
+    header {
+        height: auto;
+
+        min-height: 170px;
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 15px;
+
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    nav {
+        margin: 0;
+    }
+
+    nav h1 {
+        display: flex;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .navicon {
+        font-size: 14px;
+
+        padding: 8px 11px;
+
+        margin: 3px;
+    }
+
+
+    /*
+       On mobile the image is no longer
+       positioned inside the header.
+    */
+
+    header > img {
+        position: static;
+
+        width: 280px !important;
+
+        height: 280px !important;
+
+        margin: 40px auto 0;
+
+        display: block;
+    }
+
+
+    /*
+       Hero becomes normal vertical layout.
+    */
+
+    .hero {
+        min-height: auto;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+
+        padding: 40px 5% 60px;
+    }
+
+
+    .content {
+        width: 100%;
+    }
+
+
+    .content h3 {
+        font-size: 24px;
+
+        margin-top: 30px;
+    }
+
+
+    .content h1 {
+        font-size: 38px;
+
+        white-space: normal;
+    }
+
+
+    .content p:first-of-type {
+        font-size: 17px;
+    }
+
+
+    .content p {
+        font-size: 16px;
+    }
+
+
+    .social-icons {
+        justify-content: center;
+
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ==============================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 500px) {
+
+    header > img {
+        width: 240px !important;
+
+        height: 240px !important;
+    }
+
+    .content h1 {
+        font-size: 32px;
+    }
+
+    .content h3 {
+        font-size: 21px;
+    }
+
+    .navicon {
+        font-size: 13px;
+
+        padding: 7px 9px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*{
+  margin : 0;
+  padding : 0;
+    box-sizing : border-box;
+}
+body{
+  font-family : 'Poppins', sans-serif;
+  background-color :#fff5f8;
+  color : #333;
+  line-height : 1.6;
+}
+nav {
+display : flex;
+  justify-content : right;
+  align-items : left;
+  padding : 2px;
+}
+.navicon{
+   background-color : #e75480;
+  color : white;
+  text-align : center;
+  padding : 5px;
+  content : 20px;
+  margin : 5px;
+  border-radius : 5px;
+
+
+}
+.logo{
+  font-size : 50px;
+  font-weight : bold;
+  color : #e75480;
+  margin-right : auto;
+
+}
+img{
+  -webkit-transform : translateX(180%);
+  -moz-transform : translateX(180%);
+  -ms-transform : translateX(180%);
+  -o-transform : translateX(180%);
+  transform : translateX(180%);
+  border-radius :80%;
+  width : 380px;
+  height : 450px;
+  object-fit : cover;
+  border : 8px solid #ffd6e3;
+  box-shadow : 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.social-icons{
+  margin-top : 25px;
+  color : #e75480;
+}
+.social-icons a{
+  text-decoration : none;
+  color : #e75480;
+  margin-right : 20px;
+  font-weight : bold;
+}
+.social-icons a:hover{
+  color : #e75480;
+  
+}
+footer{
+  background-color : #e75480;
+  color : #fff;
+  text-align : center;
+  padding : 2px;
+
+}
+  
+
+h1 ,h3,p{
+  display : flex;
+  text-emphasis: none;
+  text-align :left ;
+  text-transform:calc();
+}   /*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*.navIcon {
+    color : rgb(88, 67, 103);
+}
+/* This code belongs to External CSS 
+p {
+    color :rgb(9, 180, 237);
+}
+h1 {
+    color : rgb(229, 24, 106);
+}
+
+button {
+    color : rgb(6, 89, 242);
+    size : 20px;
+}
+#Pratyaksha {----id selector for the about me button
+  color:rgb(39, 171, 21)
+}
+  *{
+  color: rgb(9, 180, 237);--- it called universal selector it will select all the elements in the page which in under a body tag 
+div,p{---it is group selector it will select all the div and p elements in the page which is under a body tag
+  color: rgb(237, 9, 81);
+}
+}
+*/
+

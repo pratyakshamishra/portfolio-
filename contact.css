@@ -1,0 +1,209 @@
+/* =========================
+   BASIC RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #fff8fb;
+
+    color: #263449;
+
+    line-height: 1.6;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================
+   CONTACT CARD
+========================= */
+
+article {
+    width: 90%;
+    max-width: 800px;
+
+    background-color: white;
+
+    padding: 50px;
+
+    border-radius: 20px;
+
+    border-left: 6px solid #e83e78;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   CONTACT HEADING
+========================= */
+
+article h2 {
+    color: #d92f69 !important;
+
+    font-size: 38px;
+
+    margin-bottom: 20px;
+
+    text-align: center;
+}
+
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+article > p {
+    color: #526176;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   CONTACT INFORMATION
+========================= */
+
+article h3 {
+    color: #263449;
+
+    font-size: 24px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   LIST
+========================= */
+
+article ul {
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+}
+
+
+article li {
+    margin-bottom: 15px;
+
+    font-size: 17px;
+}
+
+
+/* =========================
+   CONTACT LINKS
+========================= */
+
+article li a {
+    display: block;
+
+    text-decoration: none;
+
+    color: #d92f69;
+
+    background-color: #fff0f5;
+
+    padding: 13px 18px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ffd6e3;
+
+    transition: all 0.3s ease;
+}
+
+
+/* =========================
+   HOVER EFFECT
+========================= */
+
+article li a:hover {
+    background-color: #e83e78;
+
+    color: white;
+
+    transform: translateX(5px);
+
+    box-shadow: 0 5px 15px rgba(232, 62, 120, 0.2);
+}
+
+
+/* =========================
+   LOCATION
+========================= */
+
+article li b {
+    display: block;
+
+    background-color: #fff0f5;
+
+    color: #526176;
+
+    padding: 13px 18px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ffd6e3;
+
+    font-weight: normal;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 30px 0;
+    }
+
+    article {
+        width: 92%;
+
+        padding: 30px 20px;
+    }
+
+    article h2 {
+        font-size: 30px;
+    }
+
+    article > p {
+        font-size: 16px;
+
+        text-align: left;
+    }
+
+    article h3 {
+        font-size: 21px;
+    }
+
+    article li {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,241 @@
+/* =========================
+   BASIC RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #fff8fb;
+
+    color: #263449;
+
+    line-height: 1.6;
+
+    padding: 0;
+}
+
+
+/* =========================
+   PROJECT PAGE
+========================= */
+
+article {
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 60px auto;
+
+    padding: 50px;
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+article > h1 {
+    text-align: center;
+
+    font-size: 38px;
+
+    color: #d92f69;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   SECOND HEADING
+========================= */
+
+article > h2 {
+    text-align: center;
+
+    font-size: 22px;
+
+    font-weight: normal;
+
+    color: #526176;
+
+    margin-bottom: 40px;
+}
+
+
+/* =========================
+   PROJECT HEADING
+========================= */
+
+article > h3 {
+    font-size: 30px;
+
+    color: #263449;
+
+    margin-bottom: 30px;
+
+    border-left: 5px solid #e83e78;
+
+    padding-left: 15px;
+}
+
+
+/* =========================
+   PROJECT LIST
+========================= */
+
+article ul {
+    margin-left: 25px;
+
+    margin-bottom: 10px;
+}
+
+
+/* Project title */
+
+article li {
+    color: #d92f69;
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   PROJECT DESCRIPTION
+========================= */
+
+article p {
+    font-size: 17px;
+
+    color: #526176;
+
+    line-height: 1.8;
+
+    margin: 0 0 15px 0;
+
+    padding: 0 0 25px 0;
+
+    border-bottom: 1px solid #f2dce5;
+}
+
+
+/* =========================
+   PROJECT LINK
+========================= */
+
+article a {
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: white;
+
+    background-color: #e83e78;
+
+    padding: 8px 18px;
+
+    border-radius: 20px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Link hover */
+
+article a:hover {
+    background-color: #c92d61;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(232, 62, 120, 0.25);
+}
+
+
+/* =========================
+   SPACE BETWEEN PROJECTS
+========================= */
+
+/*
+   Your HTML uses <ul> around
+   the project titles and links.
+*/
+
+article ul:not(:first-of-type) {
+    margin-top: 20px;
+}
+
+
+/* =========================
+   PROJECT CARDS EFFECT
+========================= */
+
+article li b {
+    color: #d92f69;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    article {
+        width: 92%;
+
+        padding: 30px 20px;
+
+        margin: 30px auto;
+    }
+
+    article > h1 {
+        font-size: 28px;
+    }
+
+    article > h2 {
+        font-size: 18px;
+    }
+
+    article > h3 {
+        font-size: 25px;
+    }
+
+    article li {
+        font-size: 18px;
+    }
+
+    article p {
+        font-size: 16px;
+
+        line-height: 1.7;
+    }
+
+    article a {
+        font-size: 14px;
+
+        padding: 7px 15px;
+    }
+}
